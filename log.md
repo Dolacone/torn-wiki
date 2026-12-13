@@ -96,3 +96,10 @@ Append-only chronological record of all Ingest operations.
 - 新增 [[gym-formula]]：Vladar 試算表的 gym 公式、50M 以上 stat 調整式與各 stat 常數。
 - 依 [[gym-formula]] 修正 [[happy-jumping]] 的 Happy 翻倍收益與 [[training-strategy]] 的 50M 說明。
 - 修正 [[happy-jumping]] 的「指數成長」用詞、[[training-strategy]] 的 gym dots 單位、[[ignorance-is-bliss]] 的 Refill 花費 (30 Points)、[[happy-mechanics]] 的 Candy 超過上限說明。
+
+## [2026-12-13] ingest | Training ratio 1M Energy simulation (self-derived)
+
+- [[training-ratios]] 新增 1,000,000 Energy 試算：起點 BSS 10000，比較 STR+SPD 1:1、Defense Whore (3:4:3:0)、Hank's、Baldr's 的 BS 與 BSS。
+- 結果：BS 排名 STR+SPD 1:1 > Defense Whore > Hank's > Baldr's，BSS 排名相反。
+- 試算中 Hank's 的 BS 比 Baldr's 高 1.5%，與同頁 Hank's Ratio 段落的約 5-7% 不一致。
+- [[training-ratios]] 參考資料補上 Torn Wiki Gym 頁 (專項健身房的 25% 條件)。

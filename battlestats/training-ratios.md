@@ -57,6 +57,55 @@
 | Defense (Baldr/Hank) | Mr. Isoyamas | Dexterity/Others | Balboas/Frontline | George's |
 | Dexterity (Baldr/Hank) | Elites | Defense/Others | Balboas/Frontline | George's |
 
+## 1,000,000 Energy 試算 (2026-12-13)
+
+試算前提：四種流派起點 BSS 都是 10000，各自照比例訓練 1,000,000 Energy。BSS 定義見 [[combat-formulas]]，訓練公式見 [[gym-formula]]。
+
+### 起點 (BSS 10000)
+
+| 流派 | 比例 (STR:DEF:SPD:DEX) | STR | DEF | SPD | DEX | BS |
+| --- | --- | --- | --- | --- | --- | --- |
+| STR+SPD 1:1 | 1:0:1:0 | 25.00m | 0 | 25.00m | 0 | 50.00m |
+| Defense Whore | 3:4:3:0 | 10.05m | 13.40m | 10.05m | 0 | 33.49m |
+| Hank's | 27.78:34.72:27.78:9.72 | 7.27m | 9.08m | 7.27m | 2.54m | 26.16m |
+| Baldr's | 30.86:22.22:24.69:22.22 | 7.75m | 5.58m | 6.20m | 5.58m | 25.12m |
+
+- BS = (BSS / Σ sqrt(p_i))²，p_i 是各 stat 佔 BS 的比例。
+
+### 訓練 1,000,000 Energy 後
+
+| 流派 | STR | DEF | SPD | DEX | BS | BSS |
+| --- | --- | --- | --- | --- | --- | --- |
+| STR+SPD 1:1 | 1.326b | 0 | 1.326b | 0 | 2.651b | 72,818 |
+| Defense Whore | 0.740b | 0.987b | 0.740b | 0 | 2.467b | 85,831 |
+| Hank's | 0.620b | 0.775b | 0.620b | 0.217b | 2.233b | 92,385 |
+| Baldr's | 0.679b | 0.489b | 0.543b | 0.489b | 2.199b | 93,568 |
+
+- BS 排名：STR+SPD 1:1 > Defense Whore > Hank's > Baldr's。
+- BSS 排名與 BS 相反。
+- STR+SPD 1:1 對 Baldr's 的 BS 倍數從起點 1.99 倍縮到 1.21 倍。
+  - stat 超過 50M 後 S_adj 增加很慢：1.3b 代入得 65.6m，500m 代入得 55.9m。
+  - 每次訓練的增加量主要由 gym dots 決定，起點 BS 的差距被攤平。
+- Hank's 的 BS 比 Baldr's 高 1.5%，低於本頁 Hank's Ratio 段落寫的約 5-7%。
+- Happy 改為 99,999 時排名不變，各流派 BS 多 22-24%。
+
+### 試算假設
+
+- Happy 固定 5000，Mult = 1。
+- 隨機項取 B，不計 C 的範圍。
+- 每一 train 給離目標比例最遠的 stat。
+- 各流派全程維持健身房使用權：
+
+| 流派 | STR | DEF | SPD | DEX |
+| --- | --- | --- | --- | --- |
+| STR+SPD 1:1 | Frontline Fitness | - | Frontline Fitness | - |
+| Defense Whore | Frontline Fitness | Mr. Isoyamas | Frontline Fitness | - |
+| Hank's | Frontline Fitness | Mr. Isoyamas | Frontline Fitness | George's |
+| Baldr's | Gym 3,000 | George's | Frontline Fitness | George's |
+
+- Gym dots：George's 7.3、Frontline Fitness 7.5、Gym 3,000 與 Mr. Isoyamas 8.0。
+- STR+SPD 1:1 不符合 Gym 3,000 與 Total Rebound 的條件：該 stat 需比第二高的 stat 高 25%。
+
 ## 總結與考量 (Summary & Considerations)
 
 - 戰鬥力 vs 總額：Hank's Ratio 追求最高的屬性總額，但在戰鬥中由於一項屬性極低，面對同等級對手時常處於劣勢。
@@ -68,3 +117,4 @@
 ## 參考資料 (References)
 
 - [Hank's Ratio / Baldr's Ratio Guide by Baldr](https://www.torn.com/forums.php#/p=threads&f=61&t=16132234&b=0&a=0)
+- [Torn Wiki Gym](https://wiki.torn.com/wiki/Gym)
