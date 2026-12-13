@@ -109,3 +109,9 @@ Append-only chronological record of all Ingest operations.
 - 新增 [[christmas-town]]：17 張 Snow Globe 故事地圖的地圖連結、地圖作者與攻略連結，2026-12-12 確認都能進入。
 - 記錄原文缺漏：Holiday Terror 與 Legend of Torn 影片教學的連結失效，Christmas Town (Amonette) 與 Legend of Torn 共用同一個 mapID。
 - [[se-cap-analysis]] 的 Christmas Town 改為 [[christmas-town]] 連結。
+
+## [2026-12-13] ingest | Notion Christmas Town (12/19-12/31)
+
+- [[christmas-town]] 改用 Notion 頁的結構：活動 A 撿垃圾、活動 B Christmas Town (Ornaments、每日任務、跑地圖撿東西、散步建議地點、活動兌換)。
+- 論壇整理的 17 張故事地圖表移到 Ornaments 底下的「故事地圖與攻略」。
+- 新增每日任務路線 (small map)、寶箱地圖座標 517,40、數字寶箱規則、4 間兌換商店建議。
