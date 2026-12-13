@@ -103,3 +103,9 @@ Append-only chronological record of all Ingest operations.
 - 結果：BS 排名 STR+SPD 1:1 > Defense Whore > Hank's > Baldr's，BSS 排名相反。
 - 試算中 Hank's 的 BS 比 Baldr's 高 1.5%，與同頁 Hank's Ratio 段落的約 5-7% 不一致。
 - [[training-ratios]] 參考資料補上 Torn Wiki Gym 頁 (專項健身房的 25% 條件)。
+
+## [2026-12-13] ingest | Forum CT Ultimate Snow Globe Guide(s)
+
+- 新增 [[christmas-town]]：17 張 Snow Globe 故事地圖的地圖連結、地圖作者與攻略連結，2026-12-12 確認都能進入。
+- 記錄原文缺漏：Holiday Terror 與 Legend of Torn 影片教學的連結失效，Christmas Town (Amonette) 與 Legend of Torn 共用同一個 mapID。
+- [[se-cap-analysis]] 的 Christmas Town 改為 [[christmas-town]] 連結。

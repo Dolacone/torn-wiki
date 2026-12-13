@@ -4,7 +4,7 @@ SE (Stat Enhancer) Cap 指的是使用 SE 的財務效益超越使用 Cans 時�
 
 ## 市場現況與效益 (Market & Efficiency Overview)
 
-- 近年因 Halloween 與 Christmas Town 活動，大量 Cans 流入市場，導致價格創下歷史新低。
+- 近年因 Halloween 與 [[christmas-town]] 活動，大量 Cans 流入市場，導致價格創下歷史新低。
 - 便宜的 Cans 配合新的 Exponential gym gains formula，使得 Cans 在非常高的 Stats 階段依然比 SE 更具成本效益。
 - 效益計算的假設基準：單個 SE 價格 450m、標準 Gym 加成、5025 Happy、在消耗 50 Energy 的專項 Gym 中訓練，並具有 19% 的 Steadfast Faction 加成。
 
