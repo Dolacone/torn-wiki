@@ -118,7 +118,15 @@
 - Pixie Sticks 在 11/14 糖果節 ([[world-diabetes-day]]) 賣出最好。
 - Ornament 商店的加跑速物品永久有效，往後每年活動都有加成。
 
+## 賺錢機會
+
+- 活動會大量產出 Energy Drink。
+- 活動期間收購 Energy Drink，留到隔年 Caffeine Con (10/14 至 10/16) 之前賣掉。
+    - Caffeine Con 期間 Energy Drink 效果加倍。
+- 其他活動的價格規律見 [[event-trading]]。
+
 ## Sources
 
 - [Notion: Christmas Town (12/19-12/31)](https://dolacone.notion.site/Christmas-Town-12-19-12-31-2ca370e579b1800bb771f067b888acbf)
 - [CT Ultimate Snow Globe Guide(s), faction forum, 2026-12-12](https://www.torn.com/forums.php#/p=threads&f=999&t=16629766&b=1&a=22295)
+- [Torn Wiki: Current Events](https://wiki.torn.com/wiki/Current_Events)

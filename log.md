@@ -115,3 +115,7 @@ Append-only chronological record of all Ingest operations.
 - [[christmas-town]] 改用 Notion 頁的結構：活動 A 撿垃圾、活動 B Christmas Town (Ornaments、每日任務、跑地圖撿東西、散步建議地點、活動兌換)。
 - 論壇整理的 17 張故事地圖表移到 Ornaments 底下的「故事地圖與攻略」。
 - 新增每日任務路線 (small map)、寶箱地圖座標 517,40、數字寶箱規則、4 間兌換商店建議。
+
+## [2026-12-29] ingest | User notes Christmas Town
+
+- [[christmas-town]] 新增賺錢機會一節：活動期間收購 Energy Drink，隔年 Caffeine Con (10/14 至 10/16) 之前賣掉。
