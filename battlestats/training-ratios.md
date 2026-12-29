@@ -24,7 +24,8 @@
 - Dexterity：George's (10e)
 
 ### 特點與評價 (Pros, Cons & Evaluation)
-- 優點：更高的總屬性獲取率 (比 Baldr's 高約 5-7%)。
+- 優點：長期總屬性略高。起點 BSS 10000、Happy 5000 時，1,000,000 Energy 後比 Baldr's 高 1.5%，3,000,000 Energy 後高 3.5%。
+    - 差距隨 Energy 量變動：100,000 Energy 後高 5.1%，300,000 Energy 後低 0.7%。
 - 缺點：極度不平衡。其中一項防禦屬性 (Defense 或 Dex) 必須保持在總額 10% 以下，成為防守上的巨大漏洞。
 - 限制：若某一屬性過高，將會失去 25e 健身房的進入權限。
 
@@ -45,7 +46,7 @@
 
 ### 特點與評價 (Pros, Cons & Evaluation)
 - 優點：更均衡的屬性配置。最低屬性仍能維持在 22% 左右，沒有明顯致命傷。
-- 缺點：總增益低於 Hank's Ratio。
+- 缺點：長期總增益略低於 Hank's Ratio。
 - 推薦：對於大多數非專業數據玩家，這是最理想的通用流派。
 
 ## 配置建議表 (Configuration Table)
@@ -86,7 +87,7 @@
 - STR+SPD 1:1 對 Baldr's 的 BS 倍數從起點 1.99 倍縮到 1.21 倍。
   - stat 超過 50M 後 S_adj 增加很慢：1.3b 代入得 65.6m，500m 代入得 55.9m。
   - 每次訓練的增加量主要由 gym dots 決定，起點 BS 的差距被攤平。
-- Hank's 的 BS 比 Baldr's 高 1.5%，低於本頁 Hank's Ratio 段落寫的約 5-7%。
+- Hank's 的 BS 比 Baldr's 高 1.5%。
 - Happy 改為 99,999 時排名不變，各流派 BS 多 22-24%。
 
 ### 試算假設
